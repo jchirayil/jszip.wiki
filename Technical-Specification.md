@@ -1,6 +1,6 @@
 # JSZIP Technical Specification
 
-Draft: v0.1
+_Draft: v0.1_
 
 ## File Overivew
 
