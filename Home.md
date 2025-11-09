@@ -12,24 +12,9 @@ JSZIP will combine:
 
 The goal is to provide the flexibility of JSON, the space efficiency of compression, and the queryability of structured storage — in one coherent, open format.
 
-## Motivation
-
-JSON has become a ubiquitous data format for structured and semi-structured data. However, it suffers from:
-
-* **Redundancy** (repeated keys)
-* **Large storage** footprint, and
-* **Inefficiency** for querying large files.
-
-Existing solutions either:
-
-* Compress entire files (e.g., gzip), losing queryability, or
-* Convert data into other structured formats (e.g., Parquet, ORC) which are less human-readable and JSON-friendly.
-
-**JSZIP** proposes a middle path — keep JSON’s hierarchical structure and accessibility, but add compression and a built-in index layer.
-
 ## Documents
 
-* [Project Requirement Document]()
-* [Technical Specification]()
+* [Project Requirement Document](https://github.com/jchirayil/jszip/wiki/Requirement-Document)
+* [Technical Specification](https://github.com/jchirayil/jszip/wiki/Technical-Specification)
 
 > “**Searchable compression for JSON** — compact, indexable, and portable.”
