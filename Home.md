@@ -1,5 +1,4 @@
 # JSZIP - A Compressed, Indexed, Searachable JSON Container Format
-Project Requirement Document
 
 The **JSZIP** project aims to design and implement a new file format and supporting library that allows **compression of large JSON data** while retaining the ability to **search keys and values (even nested)** without fully decompressing the file.
 
