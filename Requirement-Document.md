@@ -152,13 +152,6 @@ Each of these projects solved part of the problem space — JSZIP’s innovation
 
 ## Conclusion
 
-**JSZIP** is envisioned as a **bridge between JSON’s flexibility and structured compression efficiency**, filling a gap between pure compression tools and database-level solutions.
-It provides:
-
-* File-based portability,
-* Partial decompression access, and
-* Direct searchability.
-
 By combining ideas from **Parquet, CLP, Zarr**, and **compress-json**, this project pays homage to existing innovations while carving a new niche:
 
 > “**Searchable compression for JSON** — compact, indexable, and portable.”
